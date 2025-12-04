@@ -45,3 +45,12 @@ if __name__=="__main__":
     dt['Location']=dt['Original'].apply(lambda x: get_location(x))
     print(dt['Location'].head(30))
 
+ #Go to the project directory
+
+#  cd Parser-Shortlisting-Project
+#Install dependencies
+
+#  pip install -r requirements.txt
+#Start the web app
+
+# python -m flask run #
